@@ -1,6 +1,6 @@
 cask "vellum" do
-  version "2.0.0"
-  sha256 "f68e606a40edf8ad95d8332856785bc69c92718faf5afaec71064cc02fb4bdd2"
+  version "2.0.1"
+  sha256 "66df5757cbf6d1501832488ab467d52652a97a2c6b7526e01af2f78391eb2370"
 
   url "https://github.com/emre-t808/vellum/releases/download/v#{version}/Vellum-#{version}.dmg",
       verified: "github.com/emre-t808/vellum/"
